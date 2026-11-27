@@ -1,0 +1,7 @@
+description = "GitHub actions for Rust binary projects"
+
+prefix = "__SP_"
+suffix = "__"
+
+[variables]
+BINARY = "Binary name used in cargo"
